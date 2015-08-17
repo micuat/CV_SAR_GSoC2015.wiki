@@ -2,13 +2,12 @@ Equipment
 ========
 
 * Camera (currently only Kinect is supported)  
-    photo here
+    ![](http://cim.mcgill.ca/~nhieda/upload/GSoC/kinect2.jpg)
 * Projector  
-    photo here
+    ![](http://cim.mcgill.ca/~nhieda/upload/GSoC/projector2.jpg)
 * Projection target
     * Good example: something solid (e.g., mannequin)  
-        photo here
+        ![](http://cim.mcgill.ca/~nhieda/upload/GSoC/mask2.jpg)
     * Bad example: something complicated (e.g., stickman)  
-        photo here
+        ![](http://cim.mcgill.ca/~nhieda/upload/GSoC/stickman2.jpg)
 * Dim-light room
-    photo here
