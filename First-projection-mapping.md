@@ -1,3 +1,8 @@
+[Structured light](#structured-light)  
+[Mesh generation](#mesh-generation)  
+[Unity3D projection mapping](#unity3d-projection-mapping)
+
+
 Structured light
 --------
 
@@ -15,7 +20,7 @@ Structured light
 
 7. Hit any key to close the app.
 
-Segmentation and UV mapping
+Mesh generation
 --------
 
 1. Run *rgbd-example-cluster_projection*. Wait until windows show up.
