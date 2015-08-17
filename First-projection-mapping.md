@@ -38,4 +38,5 @@ Unity3D projection mapping
 
 3. Drag the 3D mesh file to the Hierarchy tab. Then, expand the *mesh_N_M* tree to reveal *default* GameObject.
 
-4. Build and run an executable file (shortcut: ctrl + B). Uncheck *Windowed* for the fullscreen mode, and select the projector screen on *Select monitor*.
+4. Run the project.  
+    ![](http://cim.mcgill.ca/~nhieda/upload/GSoC/projected2.jpg)
