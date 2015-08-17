@@ -1,6 +1,3 @@
-First Projection Mapping
-========
-
 Structured light
 --------
 
