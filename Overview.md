@@ -2,7 +2,7 @@ Overview
 ========
 
 1. Prepare graphics to map (download from internet, or draw by yourself!).  
-    photo here
+    ![](http://cim.mcgill.ca/~nhieda/upload/GSoC/draw.jpg)
 
 2. Project "structured light" to scan the object.  
     photo here
