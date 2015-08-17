@@ -5,7 +5,7 @@
     photo here
 
 3. Generate a 3D mesh of the object.  
-    photo here
+    ![](http://cim.mcgill.ca/~nhieda/upload/GSoC/mesh.jpg)
 
 4. Open Unity3D to align the image, and enjoy projection mapping!  
-    photo here
+    ![](http://cim.mcgill.ca/~nhieda/upload/GSoC/projected2.jpg)
