@@ -1,6 +1,3 @@
-Equipment
-========
-
 * Camera (currently only Kinect is supported)  
     ![](http://cim.mcgill.ca/~nhieda/upload/GSoC/kinect2.jpg)
 * Projector  
