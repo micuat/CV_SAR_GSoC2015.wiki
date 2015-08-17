@@ -1,6 +1,6 @@
-[Video](video)  
-[Animation](animation)  
-[Interaction using a sensor](interaction-using-a-sensor)
+[Video](#video)  
+[Animation](#animation)  
+[Interaction using a sensor](#interaction-using-a-sensor)
 
 Video
 --------
