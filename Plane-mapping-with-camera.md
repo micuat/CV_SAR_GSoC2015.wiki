@@ -1,4 +1,4 @@
-This tutorial explains how to map quad textures on planar surfaces. The first step, structured lighting with a webcam, makes mapping easier, but it is not a mandatory step.
+This tutorial explains how to map quad textures on planar surfaces.
 
 1. Structured lighting, and import `projectorImage.png` to Unity.
 
