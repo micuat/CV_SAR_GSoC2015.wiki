@@ -8,5 +8,7 @@ Video
 Animation
 --------
 
+![](http://cim.mcgill.ca/~nhieda/upload/GSoC/unityAnimation2.jpg)
+
 Interaction using a sensor
 --------
