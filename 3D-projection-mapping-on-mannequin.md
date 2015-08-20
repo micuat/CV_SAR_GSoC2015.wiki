@@ -6,7 +6,15 @@
 Structured light
 --------
 
-1. Run *rgbd-example-sensor_projector_calibration*.
+1. Open a calibration window by selecting *Window* -> *Calibration*.  
+    ![](http://cim.mcgill.ca/~nhieda/upload/GSoC/menu2.jpg)
+
+2. Fill device ID and other parameters. Check *Use Kinect*:  
+    ![](http://cim.mcgill.ca/~nhieda/upload/GSoC/captureKinect2.jpg)
+
+3. Press *Start Scanning*.
+
+2. Wait until windows show up.
 
 2. Move *pattern* window to the projector screen, and press **f** key to make it fullscreen. If needed, press **w** to return to a window.
 
@@ -23,7 +31,10 @@ Structured light
 Mesh generation
 --------
 
-1. Run *rgbd-example-cluster_projection*. Wait until windows show up.
+1. Press *Start Meshing*:  
+    ![](http://cim.mcgill.ca/~nhieda/upload/GSoC/captureKinect2.jpg)
+
+2. Wait until windows show up.
 
 2. *clusterN* windows represent planes. *mesh_N_M* windows represent other objects (including the target object). 3D meshes are saved as *mesh_N_M.obj*.
 
