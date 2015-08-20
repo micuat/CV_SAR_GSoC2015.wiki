@@ -6,7 +6,7 @@ This tutorial explains how to map quad textures on planar surfaces using a webca
 2. Open a calibration window by selecting *Window* -> *Calibration*.  
     ![](http://cim.mcgill.ca/~nhieda/upload/GSoC/menu2.jpg)
 
-3. Fill device ID and other parameters. Uncheck *Use Kinect*:
+3. Fill device ID and other parameters. Uncheck *Use Kinect*:  
     ![](http://cim.mcgill.ca/~nhieda/upload/GSoC/captureNoKinect2.jpg)
 
 4. Press *Start Scanning*.
